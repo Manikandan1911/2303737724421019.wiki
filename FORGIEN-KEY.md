@@ -10,6 +10,9 @@ SELECT * FROM project;
 
 SELECT * FROM EMP;
 
+OUTPUT:
+![6](https://github.com/user-attachments/assets/51dfa8b0-9f84-401d-a041-e671ea282632)
+
 
 
 EXPLANATION
